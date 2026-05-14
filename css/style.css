@@ -1,0 +1,168 @@
+/* =============================================================================================================
+Reset y Configuracion base
+================================================================================================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%;
+}
+
+body{
+    overflow-x: hidden;
+    background-color: var(--color-primario);
+    margin: 0;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: var(--color-texto);
+}
+
+/* ==========================================================================
+Variables y utilidades
+========================================================================== */
+
+:root{
+--color-primario: hsl(261, 100%, 62%);
+--color-secundario: hsl(292, 100%, 62%);
+--color-terciario: hsl(230, 100%, 62%);
+--color-texto: hsl(220, 20%, 15%);
+
+
+/*Bordes*/
+--color-sombra: 2px solid rgb(36, 35, 35);
+--borde-oscuro: 3px solid black;
+
+}
+
+
+/*=================================================================================================================
+Layout
+=================================================================================================================*/
+
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: var(--borde-oscuro);
+    border-top: var(--color-sombra);
+    border-left: var(--color-sombra);
+    background-color: var(--color-secundario);
+    max-width: 800px;
+    margin: 1rem auto;
+    margin-top: 1%;
+    margin-bottom: 1%;
+    border-radius: 10px 30px 10px 30px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:1rem;
+    margin-right: 20px ;
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+img {
+    width: 100%;
+    display: block;
+    border-top-left-radius: 10%  ;
+    border-top-right-radius: 10%;
+    border: var(--borde-oscuro)
+}
+
+.foto-tarjeta{
+    transition: 0.3s;
+    padding: 10px; 
+    border-radius: 10%;
+}
+
+.foto-tarjeta:hover{
+    background-color: var(--color-secundario);
+    transform: scale(1.02);
+    border-bottom: var(--color-sombra);
+    border-right: var(--color-sombra);
+}
+
+.footer {
+    background-color: hsl(230, 100%, 74%);
+    display: flex;
+    justify-content: center;
+    border-top: var(--borde-oscuro);
+}
+
+.titulo-principal{
+    display: flex;
+    justify-content: center;
+    border-radius: 10px 20px 10px 20px;
+    background-color: var(--color-terciario);
+    border: var(--borde-oscuro);
+}
+
+.foto-info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-terciario);
+    padding-bottom: 10%;
+    margin-top: 10%;
+    margin-bottom: 10%;
+    
+    border-bottom-left-radius: 30px ;
+    border-bottom-right-radius: 30px ;
+    border: var(--borde-oscuro)
+}
+
+
+.footer {
+    background-color: hsl(230, 100%, 74%);
+    display: flex;
+    justify-content: center;
+    border-top: var(--borde-oscuro);
+}
+
+
+/* ================================================================================================================
+Media queries (Responsive) 
+=================================================================================================================/*
+
+/* Tablet */ 
+
+@media (max-width: 768px) {
+    .galeria{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/*Celular*/
+
+@media (max-width: 480px){
+    .galeria{
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/*
+ * INVESTIGACIÓN: ¿Qué es HSL y por qué usarlo?
+ * 
+ * TODO: Responde estas preguntas en este comentario:
+ * 
+ * 1. ¿Qué significa cada valor en hsl()?
+ *    - H (Hue): tono/color base (rojo, azul, verde, etc)
+ *    - S (Saturation): intensidad del color
+ *    - L (Lightness): qué tan claro u oscuro es el color
+ * 
+ * 2. ¿Por qué HSL puede ser más útil que HEX o RGB?
+ *    Escribe al menos 2 razones:
+ *    - Es más fácil crear paletas de colores
+ *    - Permite aclarar u oscurecer colores fácilmente
+ * 
+ * 3. Ejemplo práctico: ¿Cuándo usarías HSL en un proyecto real?
+ *    - Para mantener colores consistentes en una página web o hacer temas visuales
+ */
