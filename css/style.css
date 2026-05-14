@@ -89,7 +89,8 @@ img {
 }
 
 .footer {
-    background-color: hsl(230, 100%, 74%);
+    /*background-color: hsl(230, 100%, 74%);*/
+    background-color: var(--color-terciario);
     display: flex;
     justify-content: center;
     border-top: var(--borde-oscuro);
